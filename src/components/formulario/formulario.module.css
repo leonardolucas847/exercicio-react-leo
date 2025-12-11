@@ -1,0 +1,47 @@
+.form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: grid;
+    grid-template-columns:  1fr 1fr 1fr;
+    gap: 16px;
+}
+
+.formItem{
+    padding: 0 20px;
+    list-style: none;
+    
+}
+input {
+    font-size: 20px;
+    border-color: rgba(53, 7, 255, 0.2);
+    background-color: rgba(53, 7, 255, 0.1);
+    color: navy;
+    padding: 5px;
+    
+}
+li span{
+    color: navy;
+    font-size: 24px;
+
+}
+.spandestaque { 
+    text-transform: uppercase;
+    background-color: rgba(53, 7, 255, 0.5);
+    color: white;
+
+}
+
+button {
+    color: navy;
+    font-size: 30px;
+    border-color: rgba(53, 7, 255, 0.2);
+    background-color: rgba(53, 7, 255, 0.1);
+    margin: 40px;
+    padding: 8px;
+}
+
+
+
+
+
